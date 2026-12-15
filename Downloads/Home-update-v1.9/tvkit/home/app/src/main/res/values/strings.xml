@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_service_desc">Opens the Home quick panel when the remote\'s Settings button is pressed. Reacts to that one button only.</string>
+</resources>
